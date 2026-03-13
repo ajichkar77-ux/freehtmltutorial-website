@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Learn HTML Easily</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+<style>
+body { font-family: Arial; background: #f0f4ff; }
+.hero { background: linear-gradient(135deg, #007bff, #00d4ff); color: white; text-align: center; padding: 100px 20px; }
+.page { display: none; padding: 40px 20px; }
+.active { display: block; }
+.card:hover { transform: scale(1.03); transition: .3s; border-color: #007bff; }
+.nav-link { cursor: pointer; }
+footer { background: #222; color: white; padding: 20px; text-align: center; margin-top: 40px; }
+.codebox { background: #272822; color: #f8f8f2; padding: 15px; border-radius: 6px; font-family: monospace; margin: 10px 0; border-left: 4px solid #007bff; }
+.note { background: #fff8e1; border-left: 4px solid #ffc107; padding: 10px 15px; margin: 10px 0; border-radius: 4px; }
+.back-btn { background: none; border: 2px solid #007bff; color: #007bff; padding: 6px 18px; border-radius: 5px; cursor: pointer; margin-bottom: 20px; }
+.back-btn:hover { background: #007bff; color: white; }
+.avatar { font-size: 2.5rem; margin-bottom: 8px; }
+</style>
+</head>
+<body>
+
+<nav class="navbar navbar-dark bg-dark navbar-expand-lg">
+  <div class="container">
+    <a class="navbar-brand" onclick="showPage('home')" style="cursor:pointer">HTML Tutor</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" onclick="showPage('home')">Home</a></li>
+        <li class="nav-item"><a class="nav-link" onclick="showPage('tutorials')">Tutorials</a></li>
+        <li class="nav-item"><a class="nav-link" onclick="showPage('about')">About</a></li>
+        <li class="nav-item"><a class="nav-link" onclick="showPage('contact')">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<section id="home" class="hero page active">
+  <h1>Learn HTML Easily</h1>
+  <p>Beginner to advanced HTML tutorials with examples.</p>
+  <button class="btn btn-light btn-lg mt-3" onclick="showPage('tutorials')">Start Learning</button>
+  <div class="mt-5 d-flex justify-content-center gap-4 flex-wrap">
+    <div class="bg-white text-dark rounded p-3" style="min-width:120px"><h4 class="text-primary mb-0">30+</h4><small>Tutorials</small></div>
+    <div class="bg-white text-dark rounded p-3" style="min-width:120px"><h4 class="text-primary mb-0">Free</h4><small>Always</small></div>
+    <div class="bg-white text-dark rounded p-3" style="min-width:120px"><h4 class="text-primary mb-0">Easy</h4><small>To Learn</small></div>
+  </div>
+</section>
+
+<section id="tutorials" class="page container">
+  <h2 class="text-center mb-2">HTML Tutorials</h2>
+  <p class="text-center text-muted mb-4">Click any topic to start learning</p>
+  <div class="row g-4">
+    <div class="col-md-4 col-sm-6"><div class="card text-center p-3" onclick="showPage('t1')" style="cursor:pointer"><div style="font-size:2rem">📄</div><h6 class="mt-2">1. HTML Introduction</h6><span class="badge bg-success">Beginner</span></div></div>
+    <div class="col-md-4 col-sm-6"><div class="card text-center p-3" onclick="showPage('t2')" style="cursor:pointer"><div style="font-size:2rem">⌨️</div><h6 class="mt-2">2. HTML Editors</h6><span class="badge bg-success">Beginner</span></div></div>
+    <div class="col-md-4 col-sm-6"><div class="card text-center p-3" onclick="showPage('t3')" style="cursor:pointer"><div style="font-size:2rem">🧱</div><h6 class="mt-2">3. Basic Structure</h6><span class="badge bg-success">Beginner</span></div></div>
+    <div class="col-md-4 col-sm-6"><div class="card text-center p-3" onclick="showPage('t4')" style="cursor:pointer"><div style="font-size:2rem">🔤</div><h6 class="mt-2">4. HTML Elements</h6><span class="badge bg-success">Beginner</span></div></div>
+    <div class="col-md-4 col-sm-6"><div class="card text-center p-3" onclick="showPage('t5')" style="cursor:pointer"><div style="font-size:2rem">🏷️</div><h6 class="mt-2">5. HTML Attributes</h6><span class="badge bg-success">Beginner</span></div></div>
+    <div class="col-md-4 col-sm-6"><div class="card text-center p-3" onclick="showPage('t6')" style="cursor:pointer"><div style="font-size:2rem">🔠</div><h6 class="mt-2">6. HTML Headings</h6><span class="badge bg-success">Beginner</span></div></div>
+    <div class="col-md-4 col-sm-6"><div class="card text-center p-3" onclick="showPage('t7')" style="cursor:pointer"><div style="font-size:2rem">📝</div><h6 class="mt-2">7. HTML Paragraphs</h6><span class="badge bg-success">Beginner</span></div></div>
+    <div class="col-md-4 col-sm-6"><div class="card text-center p-3" onclick="showPage('t8')" style="cursor:pointer"><div style="font-size:2rem">✏️</div><h6 class="mt-2">8. HTML Formatting</h6><span class="badge bg-success">Beginner</span></div></div>
+    <div class="col-md-4 col-sm-6"><div class="card text-center p-3" onclick="showPage('t9')" style="cursor:pointer"><div style="font-size:2rem">🔗</div><h6 class="mt-2">9. HTML Links</h6><span class="badge bg-success">Beginner</span></div></div>
+    <div class="col-md-4 col-sm-6"><div class="card text-center p-3" onclick="showPage('t10')" style="cursor:pointer"><div style="font-size:2rem">🖼️</div><h6 class="mt-2">10. HTML Images</h6><span class="badge bg-success">Beginner</span></div></div>
+    <div class="col-md-4 col-sm-6"><div class="card text-center p-3" onclick="showPage('t11')" style="cursor:pointer"><div style="font-size:2rem">🌈</div><h6 class="mt-2">11. HTML Colors</h6><span class="badge bg-success">Beginner</span></div></div>
+    <div class="col-md-4 col-sm-6"><div class="card text-center p-3" onclick="showPage('t12')" style="cursor:pointer"><div style="font-size:2rem">💬</div><h6 class="mt-2">12. HTML Comments</h6><span class="badge bg-success">Beginner</span></div></div>
+    <div class="col-md-4 col-sm-6"><div class="card text-center p-3" onclick="showPage('t13')" style="cursor:pointer"><div style="font-size:2rem">📋</div><h6 class="mt-2">13. HTML Lists</h6><span class="badge bg-warning text-dark">Intermediate</span></div></div>
+    <div class="col-md-4 col-sm-6"><div class="card text-center p-3" onclick="showPage('t14')" style="cursor:pointer"><div style="font-size:2rem">📊</div><h6 class="mt-2">14. HTML Tables</h6><span class="badge bg-warning text-dark">Intermediate</span></div></div>
+    <div class="col-md-4 col-sm-6"><div class="card text-center p-3" onclick="showPage('t15')" style="cursor:pointer"><div style="font-size:2rem">📩</div><h6 class="mt-2">15. HTML Forms</h6><span class="badge bg-warning text-dark">Intermediate</span></div></div>
+    <div class="col-md-4 col-sm-6"><div class="card text-center p-3" onclick="showPage('t16')" style="cursor:pointer"><div style="font-size:2rem">🔢</div><h6 class="mt-2">16. Input Types</h6><span class="badge bg-warning text-dark">Intermediate</span></div></div>
+    <div class="col-md-4 col-sm-6"><div class="card text-center p-3" onclick="showPage('t17')" style="cursor:pointer"><div style="font-size:2rem">🔖</div><h6 class="mt-2">17. Classes &amp; IDs</h6><span class="badge bg-warning text-dark">Intermediate</span></div></div>
+    <div class="col-md-4 col-sm-6"><div class="card text-center p-3" onclick="showPage('t18')" style="cursor:pointer"><div style="font-size:2rem">📦</div><h6 class="mt-2">18. Div &amp; Span</h6><span class="badge bg-warning text-dark">Intermediate</span></div></div>
+    <div class="col-md-4 col-sm-6"><div class="card text-center p-3" onclick="showPage('t19')" style="cursor:pointer"><div style="font-size:2rem">🎨</div><h6 class="mt-2">19. HTML Styles</h6><span class="badge bg-warning text-dark">Intermediate</span></div></div>
+    <div class="col-md-4 col-sm-6"><div class="card text-center p-3" onclick="showPage('t20')" style="cursor:pointer"><div style="font-size:2rem">📁</div><h6 class="mt-2">20. File Paths</h6><span class="badge bg-warning text-dark">Intermediate</span></div></div>
+    <div class="col-md-4 col-sm-6"><div class="card text-center p-3" onclick="showPage('t21')" style="cursor:pointer"><div style="font-size:2rem">🧠</div><h6 class="mt-2">21. HTML Head</h6><span class="badge bg-warning text-dark">Intermediate</span></div></div>
+    <div class="col-md-4 col-sm-6"><div class="card text-center p-3" onclick="showPage('t22')" style="cursor:pointer"><div style="font-size:2rem">🏷️</div><h6 class="mt-2">22. Meta Tags</h6><span class="badge bg-warning text-dark">Intermediate</span></div></div>
+    <div class="col-md-4 col-sm-6"><div class="card text-center p-3" onclick="showPage('t23')" style="cursor:pointer"><div style="font-size:2rem">🪟</div><h6 class="mt-2">23. HTML Iframes</h6><span class="badge bg-warning text-dark">Intermediate</span></div></div>
+    <div class="col-md-4 col-sm-6"><div class="card text-center p-3" onclick="showPage('t24')" style="cursor:pointer"><div style="font-size:2rem">🎬</div><h6 class="mt-2">24. HTML Media</h6><span class="badge bg-warning text-dark">Intermediate</span></div></div>
+    <div class="col-md-4 col-sm-6"><div class="card text-center p-3" onclick="showPage('t25')" style="cursor:pointer"><div style="font-size:2rem">🏗️</div><h6 class="mt-2">25. Semantic HTML</h6><span class="badge bg-danger">Advanced</span></div></div>
+    <div class="col-md-4 col-sm-6"><div class="card text-center p-3" onclick="showPage('t26')" style="cursor:pointer"><div style="font-size:2rem">↔️</div><h6 class="mt-2">26. Block &amp; Inline</h6><span class="badge bg-danger">Advanced</span></div></div>
+    <div class="col-md-4 col-sm-6"><div class="card text-center p-3" onclick="showPage('t27')" style="cursor:pointer"><div style="font-size:2rem">📱</div><h6 class="mt-2">27. Responsive Design</h6><span class="badge bg-danger">Advanced</span></div></div>
+    <div class="col-md-4 col-sm-6"><div class="card text-center p-3" onclick="showPage('t28')" style="cursor:pointer"><div style="font-size:2rem">🎨</div><h6 class="mt-2">28. HTML Canvas</h6><span class="badge bg-danger">Advanced</span></div></div>
+    <div class="col-md-4 col-sm-6"><div class="card text-center p-3" onclick="showPage('t29')" style="cursor:pointer"><div style="font-size:2rem">♿</div><h6 class="mt-2">29. Accessibility</h6><span class="badge bg-danger">Advanced</span></div></div>
+    <div class="col-md-4 col-sm-6"><div class="card text-center p-3" onclick="showPage('t30')" style="cursor:pointer"><div style="font-size:2rem">💾</div><h6 class="mt-2">30. Web Storage</h6><span class="badge bg-danger">Advanced</span></div></div>
+  </div>
+</section>
+
+<section id="t1" class="page container">
+  <button class="back-btn" onclick="showPage('tutorials')">← Back</button>
+  <h2>1. HTML Introduction</h2><span class="badge bg-success mb-3">Beginner</span>
+  <p>HTML stands for <strong>HyperText Markup Language</strong>. It is the standard language used to build webpages.</p>
+  <div class="codebox">&lt;!DOCTYPE html&gt;<br>&lt;html&gt;<br>&nbsp;&nbsp;&lt;head&gt;&lt;title&gt;My Page&lt;/title&gt;&lt;/head&gt;<br>&nbsp;&nbsp;&lt;body&gt;<br>&nbsp;&nbsp;&nbsp;&nbsp;&lt;h1&gt;Hello World!&lt;/h1&gt;<br>&nbsp;&nbsp;&lt;/body&gt;<br>&lt;/html&gt;</div>
+  <div class="note">💡 HTML uses tags to structure content on a page.</div>
+  <button class="btn btn-primary mt-3" onclick="showPage('t2')">Next →</button>
+</section>
+
+<section id="t2" class="page container">
+  <button class="back-btn" onclick="showPage('tutorials')">← Back</button>
+  <h2>2. HTML Editors</h2><span class="badge bg-success mb-3">Beginner</span>
+  <p>You can write HTML in any text editor:</p>
+  <ul>
+    <li><strong>VS Code</strong> — Most popular, free</li>
+    <li><strong>Notepad++</strong> — Simple, Windows only</li>
+    <li><strong>Sublime Text</strong> — Fast and clean</li>
+  </ul>
+  <div class="note">💡 Use VS Code with the Live Server extension to preview instantly.</div>
+  <button class="btn btn-primary mt-3" onclick="showPage('t3')">Next →</button>
+</section>
+
+<section id="t3" class="page container">
+  <button class="back-btn" onclick="showPage('tutorials')">← Back</button>
+  <h2>3. Basic Structure</h2><span class="badge bg-success mb-3">Beginner</span>
+  <p>Every HTML page has this basic structure:</p>
+  <div class="codebox">&lt;!DOCTYPE html&gt; ← HTML5 declaration<br>&lt;html&gt; ← root element<br>&nbsp;&nbsp;&lt;head&gt; ← invisible info<br>&nbsp;&nbsp;&lt;/head&gt;<br>&nbsp;&nbsp;&lt;body&gt; ← visible content<br>&nbsp;&nbsp;&lt;/body&gt;<br>&lt;/html&gt;</div>
+  <div class="note">💡 All visible content goes inside &lt;body&gt;.</div>
+  <button class="btn btn-primary mt-3" onclick="showPage('t4')">Next →</button>
+</section>
+
+<section id="t4" class="page container">
+  <button class="back-btn" onclick="showPage('tutorials')">← Back</button>
+  <h2>4. HTML Elements</h2><span class="badge bg-success mb-3">Beginner</span>
+  <p>An element = opening tag + content + closing tag.</p>
+  <div class="codebox">&lt;p&gt;This is a paragraph&lt;/p&gt;</div>
+  <ul>
+    <li><code>&lt;h1&gt;</code> — Heading</li>
+    <li><code>&lt;p&gt;</code> — Paragraph</li>
+    <li><code>&lt;a&gt;</code> — Link</li>
+    <li><code>&lt;img&gt;</code> — Image (self-closing)</li>
+  </ul>
+  <button class="btn btn-primary mt-3" onclick="showPage('t5')">Next →</button>
+</section>
+
+<section id="t5" class="page container">
+  <button class="back-btn" onclick="showPage('tutorials')">← Back</button>
+  <h2>5. HTML Attributes</h2><span class="badge bg-success mb-3">Beginner</span>
+  <p>Attributes give extra info. They go inside the opening tag.</p>
+  <div class="codebox">&lt;a href="https://google.com"&gt;Visit Google&lt;/a&gt;<br>&lt;img src="photo.jpg" alt="My photo"&gt;</div>
+  <ul>
+    <li><strong>href</strong> — link destination</li>
+    <li><strong>src</strong> — image source</li>
+    <li><strong>alt</strong> — image description</li>
+  </ul>
+  <button class="btn btn-primary mt-3" onclick="showPage('t6')">Next →</button>
+</section>
+
+<section id="t6" class="page container">
+  <button class="back-btn" onclick="showPage('tutorials')">← Back</button>
+  <h2>6. HTML Headings</h2><span class="badge bg-success mb-3">Beginner</span>
+  <p>HTML has 6 heading levels. &lt;h1&gt; is the biggest.</p>
+  <div class="codebox">&lt;h1&gt;Heading 1&lt;/h1&gt;<br>&lt;h2&gt;Heading 2&lt;/h2&gt;<br>&lt;h3&gt;Heading 3&lt;/h3&gt;<br>&lt;h4&gt;Heading 4&lt;/h4&gt;<br>&lt;h5&gt;Heading 5&lt;/h5&gt;<br>&lt;h6&gt;Heading 6&lt;/h6&gt;</div>
+  <div class="note">💡 Use only one &lt;h1&gt; per page for SEO.</div>
+  <button class="btn btn-primary mt-3" onclick="showPage('t7')">Next →</button>
+</section>
+
+<section id="t7" class="page container">
+  <button class="back-btn" onclick="showPage('tutorials')">← Back</button>
+  <h2>7. HTML Paragraphs</h2><span class="badge bg-success mb-3">Beginner</span>
+  <p>The &lt;p&gt; tag creates a paragraph.</p>
+  <div class="codebox">&lt;p&gt;First paragraph.&lt;/p&gt;<br>&lt;p&gt;Second paragraph.&lt;/p&gt;<br>&lt;br&gt; ← line break<br>&lt;hr&gt; ← horizontal line</div>
+  <div class="note">💡 Use &lt;br&gt; to break lines inside a paragraph.</div>
+  <button class="btn btn-primary mt-3" onclick="showPage('t8')">Next →</button>
+</section>
+
+<section id="t8" class="page container">
+  <button class="back-btn" onclick="showPage('tutorials')">← Back</button>
+  <h2>8. HTML Formatting</h2><span class="badge bg-success mb-3">Beginner</span>
+  <p>Tags to format text:</p>
+  <div class="codebox">&lt;b&gt;Bold&lt;/b&gt;<br>&lt;i&gt;Italic&lt;/i&gt;<br>&lt;u&gt;Underline&lt;/u&gt;<br>&lt;strong&gt;Important&lt;/strong&gt;<br>&lt;mark&gt;Highlighted&lt;/mark&gt;<br>&lt;del&gt;Deleted&lt;/del&gt;<br>&lt;small&gt;Small text&lt;/small&gt;</div>
+  <button class="btn btn-primary mt-3" onclick="showPage('t9')">Next →</button>
+</section>
+
+<section id="t9" class="page container">
+  <button class="back-btn" onclick="showPage('tutorials')">← Back</button>
+  <h2>9. HTML Links</h2><span class="badge bg-success mb-3">Beginner</span>
+  <p>Links use the &lt;a&gt; tag with <strong>href</strong>.</p>
+  <div class="codebox">&lt;a href="https://google.com"&gt;Visit Google&lt;/a&gt;<br>&lt;a href="https://google.com" target="_blank"&gt;New tab&lt;/a&gt;</div>
+  <ul>
+    <li><code>target="_self"</code> — same tab</li>
+    <li><code>target="_blank"</code> — new tab</li>
+  </ul>
+  <button class="btn btn-primary mt-3" onclick="showPage('t10')">Next →</button>
+</section>
+
+<section id="t10" class="page container">
+  <button class="back-btn" onclick="showPage('tutorials')">← Back</button>
+  <h2>10. HTML Images</h2><span class="badge bg-success mb-3">Beginner</span>
+  <p>The &lt;img&gt; tag embeds images. Self-closing.</p>
+  <div class="codebox">&lt;img src="photo.jpg" alt="A photo" width="300"&gt;</div>
+  <ul>
+    <li><strong>src</strong> — image path</li>
+    <li><strong>alt</strong> — text if image fails</li>
+    <li><strong>width/height</strong> — size in pixels</li>
+  </ul>
+  <div class="note">⚠️ Always add alt for accessibility.</div>
+  <button class="btn btn-primary mt-3" onclick="showPage('t11')">Next →</button>
+</section>
+
+<section id="t11" class="page container">
+  <button class="back-btn" onclick="showPage('tutorials')">← Back</button>
+  <h2>11. HTML Colors</h2><span class="badge bg-success mb-3">Beginner</span>
+  <p>3 ways to write colors:</p>
+  <ul>
+    <li><strong>Name:</strong> red, blue, green</li>
+    <li><strong>HEX:</strong> #ff0000</li>
+    <li><strong>RGB:</strong> rgb(255,0,0)</li>
+  </ul>
+  <div class="codebox">&lt;p style="color:red;"&gt;Red text&lt;/p&gt;<br>&lt;p style="background-color:yellow;"&gt;Yellow bg&lt;/p&gt;</div>
+  <button class="btn btn-primary mt-3" onclick="showPage('t12')">Next →</button>
+</section>
+
+<section id="t12" class="page container">
+  <button class="back-btn" onclick="showPage('tutorials')">← Back</button>
+  <h2>12. HTML Comments</h2><span class="badge bg-success mb-3">Beginner</span>
+  <p>Comments are not shown in the browser.</p>
+  <div class="codebox">&lt;!-- This is a comment --&gt;<br>&lt;p&gt;This is visible.&lt;/p&gt;<br>&lt;!-- &lt;p&gt;This is hidden.&lt;/p&gt; --&gt;</div>
+  <div class="note">💡 Use comments to explain your code.</div>
+  <button class="btn btn-primary mt-3" onclick="showPage('t13')">Next →</button>
+</section>
+
+<section id="t13" class="page container">
+  <button class="back-btn" onclick="showPage('tutorials')">← Back</button>
+  <h2>13. HTML Lists</h2><span class="badge bg-warning text-dark mb-3">Intermediate</span>
+  <p><strong>Unordered:</strong></p>
+  <div class="codebox">&lt;ul&gt;<br>&nbsp;&nbsp;&lt;li&gt;HTML&lt;/li&gt;<br>&nbsp;&nbsp;&lt;li&gt;CSS&lt;/li&gt;<br>&lt;/ul&gt;</div>
+  <p><strong>Ordered:</strong></p>
+  <div class="codebox">&lt;ol&gt;<br>&nbsp;&nbsp;&lt;li&gt;Step 1&lt;/li&gt;<br>&nbsp;&nbsp;&lt;li&gt;Step 2&lt;/li&gt;<br>&lt;/ol&gt;</div>
+  <button class="btn btn-primary mt-3" onclick="showPage('t14')">Next →</button>
+</section>
+
+<section id="t14" class="page container">
+  <button class="back-btn" onclick="showPage('tutorials')">← Back</button>
+  <h2>14. HTML Tables</h2><span class="badge bg-warning text-dark mb-3">Intermediate</span>
+  <p>Tables show data in rows and columns.</p>
+  <div class="codebox">&lt;table border="1"&gt;<br>&nbsp;&nbsp;&lt;tr&gt;&lt;th&gt;Name&lt;/th&gt;&lt;th&gt;Age&lt;/th&gt;&lt;/tr&gt;<br>&nbsp;&nbsp;&lt;tr&gt;&lt;td&gt;Alice&lt;/td&gt;&lt;td&gt;20&lt;/td&gt;&lt;/tr&gt;<br>&lt;/table&gt;</div>
+  <ul><li><code>&lt;tr&gt;</code> row &nbsp; <code>&lt;th&gt;</code> header &nbsp; <code>&lt;td&gt;</code> cell</li></ul>
+  <button class="btn btn-primary mt-3" onclick="showPage('t15')">Next →</button>
+</section>
+
+<section id="t15" class="page container">
+  <button class="back-btn" onclick="showPage('tutorials')">← Back</button>
+  <h2>15. HTML Forms</h2><span class="badge bg-warning text-dark mb-3">Intermediate</span>
+  <p>Forms collect input from users.</p>
+  <div class="codebox">&lt;form&gt;<br>&nbsp;&nbsp;&lt;input type="text" placeholder="Name" required&gt;<br>&nbsp;&nbsp;&lt;input type="email" placeholder="Email" required&gt;<br>&nbsp;&nbsp;&lt;button type="submit"&gt;Submit&lt;/button&gt;<br>&lt;/form&gt;</div>
+  <div class="note">💡 Use required to prevent empty submissions.</div>
+  <button class="btn btn-primary mt-3" onclick="showPage('t16')">Next →</button>
+</section>
+
+<section id="t16" class="page container">
+  <button class="back-btn" onclick="showPage('tutorials')">← Back</button>
+  <h2>16. Input Types</h2><span class="badge bg-warning text-dark mb-3">Intermediate</span>
+  <p>The type attribute changes the input:</p>
+  <div class="codebox">&lt;input type="text"&gt; ← text<br>&lt;input type="email"&gt; ← email<br>&lt;input type="password"&gt; ← hidden<br>&lt;input type="number"&gt; ← numbers<br>&lt;input type="date"&gt; ← date picker<br>&lt;input type="checkbox"&gt; ← checkbox<br>&lt;input type="radio"&gt; ← radio</div>
+  <button class="btn btn-primary mt-3" onclick="showPage('t17')">Next →</button>
+</section>
+
+<section id="t17" class="page container">
+  <button class="back-btn" onclick="showPage('tutorials')">← Back</button>
+  <h2>17. Classes &amp; IDs</h2><span class="badge bg-warning text-dark mb-3">Intermediate</span>
+  <p><strong>class</strong> = reusable. <strong>id</strong> = unique.</p>
+  <div class="codebox">&lt;p class="highlight"&gt;Text&lt;/p&gt;<br>&lt;h1 id="title"&gt;Title&lt;/h1&gt;<br><br>&lt;style&gt;<br>&nbsp;&nbsp;.highlight { color: orange; }<br>&nbsp;&nbsp;#title { color: red; }<br>&lt;/style&gt;</div>
+  <div class="note">💡 Use . for class, # for ID in CSS.</div>
+  <button class="btn btn-primary mt-3" onclick="showPage('t18')">Next →</button>
+</section>
+
+<section id="t18" class="page container">
+  <button class="back-btn" onclick="showPage('tutorials')">← Back</button>
+  <h2>18. Div &amp; Span</h2><span class="badge bg-warning text-dark mb-3">Intermediate</span>
+  <p>&lt;div&gt; = block container. &lt;span&gt; = inline container.</p>
+  <div class="codebox">&lt;div style="background:lightblue;"&gt;Block&lt;/div&gt;<br>&lt;p&gt;Sky is &lt;span style="color:blue"&gt;blue&lt;/span&gt;.&lt;/p&gt;</div>
+  <ul>
+    <li><code>&lt;div&gt;</code> — new line, full width</li>
+    <li><code>&lt;span&gt;</code> — stays inline</li>
+  </ul>
+  <button class="btn btn-primary mt-3" onclick="showPage('t19')">Next →</button>
+</section>
+
+<section id="t19" class="page container">
+  <button class="back-btn" onclick="showPage('tutorials')">← Back</button>
+  <h2>19. HTML Styles</h2><span class="badge bg-warning text-dark mb-3">Intermediate</span>
+  <p>3 ways to add CSS:</p>
+  <div class="codebox">&lt;!-- Inline --&gt;<br>&lt;p style="color:red;"&gt;Text&lt;/p&gt;<br><br>&lt;!-- Internal --&gt;<br>&lt;style&gt; p { color:blue; } &lt;/style&gt;<br><br>&lt;!-- External --&gt;<br>&lt;link rel="stylesheet" href="style.css"&gt;</div>
+  <div class="note">💡 External CSS is best for big projects.</div>
+  <button class="btn btn-primary mt-3" onclick="showPage('t20')">Next →</button>
+</section>
+
+<section id="t20" class="page container">
+  <button class="back-btn" onclick="showPage('tutorials')">← Back</button>
+  <h2>20. File Paths</h2><span class="badge bg-warning text-dark mb-3">Intermediate</span>
+  <p>File paths tell the browser where to find files.</p>
+  <div class="codebox">&lt;img src="photo.jpg"&gt; ← same folder<br>&lt;img src="images/photo.jpg"&gt; ← subfolder<br>&lt;img src="../photo.jpg"&gt; ← one folder up<br>&lt;img src="https://site.com/img.jpg"&gt; ← URL</div>
+  <button class="btn btn-primary mt-3" onclick="showPage('t21')">Next →</button>
+</section>
+
+<section id="t21" class="page container">
+  <button class="back-btn" onclick="showPage('tutorials')">← Back</button>
+  <h2>21. HTML Head</h2><span class="badge bg-warning text-dark mb-3">Intermediate</span>
+  <p>The &lt;head&gt; holds info not shown on the page.</p>
+  <div class="codebox">&lt;head&gt;<br>&nbsp;&nbsp;&lt;title&gt;My Page&lt;/title&gt;<br>&nbsp;&nbsp;&lt;meta charset="UTF-8"&gt;<br>&nbsp;&nbsp;&lt;link rel="stylesheet" href="style.css"&gt;<br>&lt;/head&gt;</div>
+  <ul>
+    <li><code>&lt;title&gt;</code> — browser tab text</li>
+    <li><code>&lt;meta&gt;</code> — page info</li>
+    <li><code>&lt;link&gt;</code> — connect CSS</li>
+  </ul>
+  <button class="btn btn-primary mt-3" onclick="showPage('t22')">Next →</button>
+</section>
+
+<section id="t22" class="page container">
+  <button class="back-btn" onclick="showPage('tutorials')">← Back</button>
+  <h2>22. Meta Tags</h2><span class="badge bg-warning text-dark mb-3">Intermediate</span>
+  <p>Meta tags give info to browsers and search engines.</p>
+  <div class="codebox">&lt;meta charset="UTF-8"&gt;<br>&lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;<br>&lt;meta name="description" content="Learn HTML"&gt;<br>&lt;meta name="author" content="Your Name"&gt;</div>
+  <div class="note">💡 Viewport meta makes your site mobile-friendly.</div>
+  <button class="btn btn-primary mt-3" onclick="showPage('t23')">Next →</button>
+</section>
+
+<section id="t23" class="page container">
+  <button class="back-btn" onclick="showPage('tutorials')">← Back</button>
+  <h2>23. HTML Iframes</h2><span class="badge bg-warning text-dark mb-3">Intermediate</span>
+  <p>Iframes embed another webpage inside your page.</p>
+  <div class="codebox">&lt;iframe src="https://example.com" width="400" height="300" title="Example"&gt;&lt;/iframe&gt;<br><br>&lt;!-- YouTube --&gt;<br>&lt;iframe src="https://www.youtube.com/embed/ID" width="400" height="250" allowfullscreen&gt;&lt;/iframe&gt;</div>
+  <button class="btn btn-primary mt-3" onclick="showPage('t24')">Next →</button>
+</section>
+
+<section id="t24" class="page container">
+  <button class="back-btn" onclick="showPage('tutorials')">← Back</button>
+  <h2>24. HTML Media</h2><span class="badge bg-warning text-dark mb-3">Intermediate</span>
+  <p>Add video and audio without plugins.</p>
+  <div class="codebox">&lt;video width="300" controls&gt;<br>&nbsp;&nbsp;&lt;source src="video.mp4" type="video/mp4"&gt;<br>&lt;/video&gt;<br><br>&lt;audio controls&gt;<br>&nbsp;&nbsp;&lt;source src="audio.mp3" type="audio/mpeg"&gt;<br>&lt;/audio&gt;</div>
+  <button class="btn btn-primary mt-3" onclick="showPage('t25')">Next →</button>
+</section>
+
+<section id="t25" class="page container">
+  <button class="back-btn" onclick="showPage('tutorials')">← Back</button>
+  <h2>25. Semantic HTML</h2><span class="badge bg-danger mb-3">Advanced</span>
+  <p>Semantic tags describe their meaning to browsers and search engines.</p>
+  <div class="codebox">&lt;header&gt;Site Header&lt;/header&gt;<br>&lt;nav&gt;Navigation&lt;/nav&gt;<br>&lt;main&gt;Main Content&lt;/main&gt;<br>&lt;section&gt;A Section&lt;/section&gt;<br>&lt;article&gt;Blog Post&lt;/article&gt;<br>&lt;aside&gt;Sidebar&lt;/aside&gt;<br>&lt;footer&gt;Footer&lt;/footer&gt;</div>
+  <div class="note">💡 Semantic HTML improves SEO and accessibility.</div>
+  <button class="btn btn-primary mt-3" onclick="showPage('t26')">Next →</button>
+</section>
+
+<section id="t26" class="page container">
+  <button class="back-btn" onclick="showPage('tutorials')">← Back</button>
+  <h2>26. Block &amp; Inline</h2><span class="badge bg-danger mb-3">Advanced</span>
+  <p>Every element is block or inline.</p>
+  <div class="codebox">Block: &lt;div&gt; &lt;p&gt; &lt;h1&gt; &lt;ul&gt;<br>→ Full width, new line<br><br>Inline: &lt;span&gt; &lt;a&gt; &lt;img&gt; &lt;strong&gt;<br>→ Stays in line with text</div>
+  <div class="note">💡 Change with CSS: display: block / inline</div>
+  <button class="btn btn-primary mt-3" onclick="showPage('t27')">Next →</button>
+</section>
+
+<section id="t27" class="page container">
+  <button class="back-btn" onclick="showPage('tutorials')">← Back</button>
+  <h2>27. Responsive Design</h2><span class="badge bg-danger mb-3">Advanced</span>
+  <p>Make your site look good on all screen sizes.</p>
+  <div class="codebox">&lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;<br><br>@media (max-width: 600px) {<br>&nbsp;&nbsp;body { font-size: 14px; }<br>}<br><br>&lt;img src="img.jpg" style="max-width:100%"&gt;</div>
+  <button class="btn btn-primary mt-3" onclick="showPage('t28')">Next →</button>
+</section>
+
+<section id="t28" class="page container">
+  <button class="back-btn" onclick="showPage('tutorials')">← Back</button>
+  <h2>28. HTML Canvas</h2><span class="badge bg-danger mb-3">Advanced</span>
+  <p>Draw graphics using JavaScript.</p>
+  <div class="codebox">&lt;canvas id="c" width="300" height="150"&gt;&lt;/canvas&gt;<br>&lt;script&gt;<br>&nbsp;&nbsp;var ctx = document.getElementById("c").getContext("2d");<br>&nbsp;&nbsp;ctx.fillStyle = "blue";<br>&nbsp;&nbsp;ctx.fillRect(20, 20, 150, 80);<br>&lt;/script&gt;</div>
+  <div class="note">💡 Canvas is used for games and charts.</div>
+  <button class="btn btn-primary mt-3" onclick="showPage('t29')">Next →</button>
+</section>
+
+<section id="t29" class="page container">
+  <button class="back-btn" onclick="showPage('tutorials')">← Back</button>
+  <h2>29. Accessibility</h2><span class="badge bg-danger mb-3">Advanced</span>
+  <p>Make your site usable for everyone.</p>
+  <ul>
+    <li>Add <strong>alt</strong> to all images</li>
+    <li>Use proper heading order h1→h2→h3</li>
+    <li>Label form fields with &lt;label&gt;</li>
+    <li>Use semantic tags</li>
+  </ul>
+  <div class="codebox">&lt;label for="email"&gt;Email:&lt;/label&gt;<br>&lt;input type="email" id="email"&gt;</div>
+  <button class="btn btn-primary mt-3" onclick="showPage('t30')">Next →</button>
+</section>
+
+<section id="t30" class="page container">
+  <button class="back-btn" onclick="showPage('tutorials')">← Back</button>
+  <h2>30. Web Storage</h2><span class="badge bg-danger mb-3">Advanced</span>
+  <p>Save data in the browser without a server.</p>
+  <div class="codebox">localStorage.setItem("name", "Alice");<br>var name = localStorage.getItem("name");<br><br>sessionStorage.setItem("page", "1");</div>
+  <ul>
+    <li><strong>localStorage</strong> — stays until cleared</li>
+    <li><strong>sessionStorage</strong> — clears when tab closes</li>
+  </ul>
+  <button class="btn btn-success mt-3" onclick="showPage('tutorials')">🎉 All Done!</button>
+</section>
+
+<section id="about" class="page container">
+  <h2 class="mb-1">About Us</h2>
+  <p class="text-muted mb-4">The team behind HTML Tutor</p>
+  <div class="row mb-4">
+    <div class="col-md-8">
+      <div class="card p-4">
+        <h5 style="color:#007bff">Our Mission</h5>
+        <p>This website helps <strong>beginners learn HTML</strong> with simple explanations and code examples — completely free.</p>
+        <p>This is a <strong>FYBCOM SEC Group Project</strong> built with HTML, CSS, Bootstrap 5 and JavaScript.</p>
+        <h5 class="mt-3" style="color:#007bff">What We Offer</h5>
+        <ul>
+          <li>30 tutorials from beginner to advanced</li>
+          <li>Code examples for every topic</li>
+          <li>Works on mobile and desktop</li>
+        </ul>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card p-3 text-center">
+        <h6 style="color:#007bff">Our Team</h6>
+        <p class="text-muted small">FYBCOM SEC — 6 Students</p>
+        <div class="row">
+          <div class="col-6 mb-3"><div class="avatar">👩</div><strong>Pranjali A</strong><br><small class="text-muted">Developer</small></div>
+          <div class="col-6 mb-3"><div class="avatar">👨</div><strong>Ayush</strong><br><small class="text-muted">Developer</small></div>
+          <div class="col-6 mb-3"><div class="avatar">👨</div><strong>Divyadarshan</strong><br><small class="text-muted">Content</small></div>
+          <div class="col-6 mb-3"><div class="avatar">👨</div><strong>Sumit</strong><br><small class="text-muted">Content</small></div>
+          <div class="col-6 mb-3"><div class="avatar">👩</div><strong>Janhavi</strong><br><small class="text-muted">Testing</small></div>
+          <div class="col-6 mb-3"><div class="avatar">👩</div><strong>Sharvari</strong><br><small class="text-muted">Presenter</small></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="page container">
+  <h2 class="mb-1">Contact Us</h2>
+  <p class="text-muted mb-4">Have a question? Send us a message!</p>
+  <div class="row">
+    <div class="col-md-5 mb-4">
+      <div class="card p-4">
+        <h6 style="color:#007bff">Get In Touch</h6>
+        <p>📧 htmltutor@secproj.com</p>
+        <p>📍 Thane, Maharashtra</p>
+        <p>🏫 FYBCOM SEC Department</p>
+      </div>
+    </div>
+    <div class="col-md-7">
+      <div class="card p-4">
+        <div class="mb-3">
+          <label class="form-label fw-bold">Name</label>
+          <input type="text" class="form-control" id="cName" placeholder="Your name">
+        </div>
+        <div class="mb-3">
+          <label class="form-label fw-bold">Email</label>
+          <input type="email" class="form-control" id="cEmail" placeholder="Your email">
+        </div>
+        <div class="mb-3">
+          <label class="form-label fw-bold">Message</label>
+          <textarea class="form-control" id="cMsg" rows="3" placeholder="Your message"></textarea>
+        </div>
+        <button class="btn btn-primary w-100" onclick="submitForm()">Submit</button>
+        <div id="successMsg" style="display:none" class="alert alert-success mt-3">✅ Message sent!</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>© 2026 HTML Tutorial Website — FYBCOM SEC Group Project</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+function showPage(page) {
+  document.querySelectorAll(".page").forEach(function(p) { p.classList.remove("active"); });
+  document.getElementById(page).classList.add("active");
+  window.scrollTo(0, 0);
+}
+function submitForm() {
+  var name = document.getElementById("cName").value.trim();
+  var email = document.getElementById("cEmail").value.trim();
+  var msg = document.getElementById("cMsg").value.trim();
+  if (!name || !email || !msg) { alert("Please fill in all fields."); return; }
+  document.getElementById("successMsg").style.display = "block";
+  document.getElementById("cName").value = "";
+  document.getElementById("cEmail").value = "";
+  document.getElementById("cMsg").value = "";
+}
+</script>
+</body>
+</html>
